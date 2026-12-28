@@ -40,7 +40,7 @@ function select(id, silent) {
 
 function photoHtml(p) {
   if (!p.photos.length) return `<div class="nophoto">${esc(t('noPhoto'))}</div>`;
-  return p.photos.map(src => `<img src="${esc(src)}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'nophoto',textContent:'${esc(t('noPhoto'))}'}))">`).join('');
+  return p.photos.map(src => `<img src="${esc(src)}" alt="" loading="lazy">`).join('');
 }
 
 function renderPanel() {
@@ -53,6 +53,7 @@ function renderPanel() {
   } else html += `<p class="hint">${esc(t('pickPoint'))}</p>`;
   html += `<h3>${esc(t('list'))}</h3><ol class="list">` + data.points.map(q => `<li><button data-id="${q.id}" class="${q.id === selected ? 'on' : ''}"><b>${q.id}</b> ${esc(q.text[lang])}</button></li>`).join('') + '</ol>';
   panel.innerHTML = html;
+  panel.querySelectorAll('.photos img').forEach(img => img.addEventListener('error', () => { const d = document.createElement('div'); d.className = 'nophoto'; d.textContent = t('noPhoto'); img.replaceWith(d); }));
   panel.querySelectorAll('[data-id]').forEach(b => b.addEventListener('click', () => select(+b.dataset.id)));
   panel.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => {
     const i = data.points.findIndex(x => x.id === selected) + +b.dataset.go;
