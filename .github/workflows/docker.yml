@@ -15,7 +15,7 @@ jobs:
         with:
           node-version: 24
       - run: npm test
-      - run: node --check app.js && node --check sw.js
+      - run: for f in public/*.js server/*.js; do node --input-type=module --check < "$f"; done
   docker:
     needs: test
     runs-on: ubuntu-latest
