@@ -12,6 +12,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a id="skip" class="skip" href="#panel"></a>
 <header>
   <h1 id="title"></h1>
   <div id="langs" role="group" aria-label="Language">
@@ -20,8 +21,9 @@
 </header>
 <main>
   <div id="map"></div>
-  <aside id="panel" aria-live="polite"></aside>
+  <aside id="panel" aria-live="polite" tabindex="-1"></aside>
 </main>
+<footer><a id="privacy" href="privacy.html"></a></footer>
 <script src="vendor/leaflet/leaflet.js"></script>
 <script type="module" src="app.js"></script>
 </body>

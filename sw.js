@@ -1,5 +1,5 @@
-const V = 'exam-app-v1';
-const CORE = ['./', 'index.html', 'app.js', 'i18n.js', 'style.css', 'data/evere.json', 'manifest.webmanifest', 'icons/icon.svg', 'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css'];
+const V = 'exam-app-v2';
+const CORE = ['./', 'index.html', 'app.js', 'i18n.js', 'style.css', 'data/evere.json', 'privacy.html', 'manifest.webmanifest', 'icons/icon.svg', 'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(CORE))); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {

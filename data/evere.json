@@ -11,8 +11,8 @@
    "lon": 4.425438,
    "text": {
     "nl": "pas op voor de naar rechts afwijkende doorgetrokken lijn",
-    "en": "look out for the continued line which runs to the right",
-    "fr": "attention a la ligne pleine en virant a gauche"
+    "en": "Look out for the continuous line that veers to the right.",
+    "fr": "Attention à la ligne continue qui dévie vers la droite."
    },
    "photos": []
   },
@@ -22,8 +22,8 @@
    "lon": 4.435993,
    "text": {
     "nl": "Pas op: rechtdoor is verboden! Naar rechts afslaan is dus verplicht.",
-    "en": "Attention: going straight ahead is forbidden! You'll have to turn to the right.",
-    "fr": "Attention: toute droite est interdit! Il faut tourner a droite."
+    "en": "Watch out: going straight ahead is forbidden! You must turn right.",
+    "fr": "Attention : il est interdit d'aller tout droit ! Il faut tourner à droite."
    },
    "photos": []
   },
@@ -33,8 +33,8 @@
    "lon": 4.437811,
    "text": {
     "nl": "Op de rechter rijstrook moet je rechtsafslaan: kies dus tijdig de linker!",
-    "en": "On the righthand lane, you'll have to turn right: move to the left lane in time!",
-    "fr": "Sur la bande droite, il faut tourner a droite: prends la bande gauche assez tot!"
+    "en": "In the right-hand lane you must turn right, so move into the left lane in time!",
+    "fr": "Sur la bande de droite, il faut tourner à droite : prenez la bande de gauche à temps !"
    },
    "photos": []
   },
@@ -44,8 +44,8 @@
    "lon": 4.41917,
    "text": {
     "nl": "Wanneer je hier een halve draai moet maken, ga dan om de doorgetrokken lijn heen!",
-    "en": "If you have to make a U-turn here, go around the first (continued) line!",
-    "fr": "S'il faut faire une demi-tour, il faut contourner la ligne pleine!"
+    "en": "If you have to make a U-turn here, go around the continuous line!",
+    "fr": "Si vous devez faire demi-tour ici, contournez la ligne continue !"
    },
    "photos": []
   },
@@ -55,8 +55,8 @@
    "lon": 4.5855687,
    "text": {
     "nl": "Pas op: dit rondpunt heeft 2 rijstroken!",
-    "en": "Attention: this roundabout has 2 lanes!",
-    "fr": "Attention: ce rondpoint as 2 bandes!"
+    "en": "Watch out: this roundabout has 2 lanes!",
+    "fr": "Attention : ce rond-point a 2 bandes !"
    },
    "photos": []
   },
@@ -66,8 +66,8 @@
    "lon": 4.418006,
    "text": {
     "nl": "Pas op: dit rondpunt heeft 2 rijstroken!",
-    "en": "Attention: this roundabout has 2 lanes!",
-    "fr": "Attention: ce rondpoint as 2 bandes!"
+    "en": "Watch out: this roundabout has 2 lanes!",
+    "fr": "Attention : ce rond-point a 2 bandes !"
    },
    "photos": []
   },
@@ -77,8 +77,8 @@
    "lon": 4.416949,
    "text": {
     "nl": "Kom je uit de Oktoberstraat en je moet linksaf; ga dan om het eilandje heen (dat op een klein rondpunt lijkt). Het blauwe bord met de pijl geeft immers aan: rijd mij langs de aangegeven kant voorbij!",
-    "en": "If you're coming from Rue d'Octobre and have to turn left; go around the little roundabout-like island. The blue sign with the arrow indicates: pass me on the indicated side!",
-    "fr": "Si tu viens du rue d'Octobre et faut tourner a gauche; contournes l'ilot que resemble une rondpoint! Le panneau blue avec la fleche dit: depasse moi a la cote indique!"
+    "en": "If you come out of Oktoberstraat and have to turn left, go around the small island that looks like a mini roundabout. The blue sign with the arrow means: pass on the side shown!",
+    "fr": "Si vous venez de la rue d'Octobre (Oktoberstraat) et devez tourner à gauche, contournez l'îlot qui ressemble à un petit rond-point. Le panneau bleu avec la flèche signifie : passez du côté indiqué !"
    },
    "photos": []
   },
@@ -88,8 +88,8 @@
    "lon": 4.437484,
    "text": {
     "nl": "Hier ga je weer terug naar rechts om rechtdoor te gaan!",
-    "en": "Go back to the right hand lane to go straight ahead!",
-    "fr": "Rabattre toi a droite pour aller toute droite!"
+    "en": "Here you move back to the right to go straight ahead!",
+    "fr": "Ici, vous revenez vers la droite pour aller tout droit !"
    },
    "photos": []
   },
@@ -99,8 +99,8 @@
    "lon": 4.43478,
    "text": {
     "nl": "Dit verkeerslicht regelt alleen het zebrapad: niet het verkeer van rechts!",
-    "en": "This trafficlight is only for the pedestrians: not for cars coming from the right!",
-    "fr": "Cette feu est uniquement pour les pietons: pas pour les voitures en venant de droite!"
+    "en": "This traffic light only controls the pedestrian crossing, not the traffic coming from the right!",
+    "fr": "Ce feu ne concerne que le passage pour piétons : pas la circulation venant de droite !"
    },
    "photos": []
   },
@@ -109,9 +109,9 @@
    "lat": 50.848747,
    "lon": 4.4347,
    "text": {
-    "nl": "Je moet hier linksaf slaan: blijf goed aan je eigen klant van de doorgetrokken witte lijn, en let op verkeer van rechts!",
-    "en": "You have to turn to the left here: stay on your side of the white line, and watch out for traffic coming from the right!",
-    "fr": "Il faut que tu tournes a gauche ici: restes bien a ta cote de la ligne pleine et soi attentif pour conducteurs de la droite!"
+    "nl": "Je moet hier linksaf slaan: blijf goed aan je eigen kant van de doorgetrokken witte lijn, en let op verkeer van rechts!",
+    "en": "You have to turn left here: stay on your own side of the continuous white line, and watch out for traffic coming from the right!",
+    "fr": "Vous devez tourner à gauche ici : restez bien de votre côté de la ligne blanche continue et faites attention à la circulation venant de droite !"
    },
    "photos": []
   },
@@ -121,8 +121,8 @@
    "lon": 4.422619,
    "text": {
     "nl": "Kom je de autostrade opgereden, geef dan genoeg gas! De maximum snelheid is 90.",
-    "en": "If you enter the highway here, accelerate sufficiently! The speedlimit's 90.",
-    "fr": "Si tu rentres l'autoroute ici, acelleres sufissament! Le limit es 90."
+    "en": "If you join the motorway here, accelerate enough! The maximum speed is 90.",
+    "fr": "Si vous entrez sur l'autoroute ici, accélérez suffisamment ! La vitesse maximale est de 90."
    },
    "photos": []
   },
@@ -132,8 +132,8 @@
    "lon": 4.414144,
    "text": {
     "nl": "Hier ergens, naast de 3 borden boven de weg, staat een bord \"70\". Hij is enigszins verborgen, maar zeker aanwezig!",
-    "en": "Ici, aux 3 panneaux au-dessus la rue, il a une panneau \"70\". Une peu cache, mais certainement la!",
-    "fr": ""
+    "en": "Somewhere here, next to the 3 signs above the road, there is a \"70\" sign. It is partly hidden, but definitely there!",
+    "fr": "Quelque part ici, à côté des 3 panneaux au-dessus de la route, se trouve un panneau « 70 ». Il est un peu caché, mais bien présent !"
    },
    "photos": []
   },
@@ -143,8 +143,8 @@
    "lon": 4.409809,
    "text": {
     "nl": "En hier een bord \"bebouwde kom\". 50 dus!",
-    "en": "And here a sign \"agglomerated zone\". That means 50!",
-    "fr": "Et ici la panneau \"zone d'agglomeration\". Ca veut dire 50!"
+    "en": "And here is a built-up area sign. So 50!",
+    "fr": "Et ici un panneau « agglomération ». Donc 50 !"
    },
    "photos": []
   },
@@ -154,8 +154,8 @@
    "lon": 4.429024,
    "text": {
     "nl": "Linksaf is verboden, behalve bestemmingsverkeer; dat ben je niet! Sla dus rechtsaf.",
-    "en": "Turning left is forbidden, except for traffic with it's destination in this street! That's not you, so turn right.",
-    "fr": "A la gauche es interdite, excepte circulation locale! Ce n'est pas toi; tourne donc a la droite."
+    "en": "Turning left is forbidden except for local traffic, and that isn't you! So turn right.",
+    "fr": "Il est interdit de tourner à gauche, sauf circulation locale ; ce n'est pas votre cas ! Tournez donc à droite."
    },
    "photos": []
   },
@@ -165,8 +165,8 @@
    "lon": 4.436771,
    "text": {
     "nl": "Kijk uit: tussen deze rondpunten in geldt een zone 30!",
-    "en": "Watch out: injbetween these 2 roundabouts there's a 30 zone!",
-    "fr": "Attention: il a une zone 30 de l'un rondpoint a l'autre!"
+    "en": "Watch out: between these 2 roundabouts there is a 30 zone!",
+    "fr": "Attention : entre ces 2 ronds-points, il y a une zone 30 !"
    },
    "photos": []
   },
@@ -176,8 +176,8 @@
    "lon": 4.444377,
    "text": {
     "nl": "Rechtdoor is alleen toegestaan voor bestemmingsverkeer: ga dus rechtsaf!",
-    "en": "Straight ahead is only allowed for traffic with it's destination in this street, so turn right!",
-    "fr": "Toute droite es interdite excepte circulation locale, il faut donc tourner a la droite!"
+    "en": "Going straight ahead is only allowed for local traffic, so turn right!",
+    "fr": "Aller tout droit n'est autorisé que pour la circulation locale : tournez donc à droite !"
    },
    "photos": []
   },
@@ -187,8 +187,8 @@
    "lon": 4.420753,
    "text": {
     "nl": "Van welke kant je ook komt: je mag niet rechtdoor. Sla dus altijd af!",
-    "en": "No matter from which side you come: you can't go straight ahead. Always make a turn!",
-    "fr": "N'importe de quelle cote tu viens, toute droite est interdite. Il faut toujours tourner!"
+    "en": "No matter which side you come from, you may not go straight ahead. Always turn!",
+    "fr": "Quel que soit le côté d'où vous venez, il est interdit d'aller tout droit. Il faut toujours tourner !"
    },
    "photos": []
   },
@@ -198,8 +198,8 @@
    "lon": 4.420356,
    "text": {
     "nl": "Daarna ga je vaak rechtdoor. Let op de borden, blijf rechts rijden en let op verkeer (fietsers) van rechts!",
-    "en": "Normally, you'll go straight ahead here. Pay attention to the signs, stay on the right and pay attention to traffic (cyclists) from the right.",
-    "fr": ""
+    "en": "You will often go straight ahead here afterwards. Pay attention to the signs, keep to the right and watch for traffic (cyclists) coming from the right!",
+    "fr": "Ensuite, vous irez souvent tout droit. Faites attention aux panneaux, restez à droite et surveillez la circulation (cyclistes) venant de droite !"
    },
    "photos": []
   },
@@ -209,8 +209,8 @@
    "lon": 4.419905,
    "text": {
     "nl": "Hier moet je rechtsaf; verkeer van links moet voorrang verlenen, maar doet dat vaak niet dus pas op!",
-    "en": "Here, you have to turn to the right. Traffic coming from the left should stop for you, but often doesn't, so watch out!",
-    "fr": "Ici, il faut que tu tournes droite. Conducteurs en venant de gauche doivent te ceder la passage, mais le font tres rare. Attention!"
+    "en": "You have to turn right here. Traffic from the left should give way to you, but often doesn't, so watch out!",
+    "fr": "Ici, vous devez tourner à droite ; la circulation venant de gauche doit vous céder le passage, mais ne le fait souvent pas : attention !"
    },
    "photos": []
   },
@@ -220,8 +220,8 @@
    "lon": 4.403694,
    "text": {
     "nl": "Bij het stopbord moet je natuurlijk stoppen. Stoppen betekent: STOPPEN; niet \"hééél langzaam rijden\". Snappie?",
-    "en": "At the stopsign, you have to stop. Stop means: STOP; not \"drive véééry slowly\". Capice?",
-    "fr": "Au panneau stop, il faut s'arreter. Stop veut dire: STOP; pas \"rouler tréééés lentement\". Compris?"
+    "en": "At the stop sign you of course have to stop. Stop means STOP, not \"drive very slowly\". Got it?",
+    "fr": "Au panneau stop, il faut bien sûr s'arrêter. Stop veut dire STOP, pas « rouler très lentement ». Compris ?"
    },
    "photos": []
   },
@@ -231,8 +231,8 @@
    "lon": 4.438938,
    "text": {
     "nl": "Een 30-zone van de bushalte bij het rondpunt totaan de bushalte (nr. 22) bij het grote kruispunt. 30 is geen 35 of 40. Even goed geen 25; niet overdrijven.",
-    "en": "A 30-zone from the busstop at the roundabout untill the busstop at the big intersection. 30 doesn't mean 35 or 40. Nor 25; don't exaggerate.",
-    "fr": "Une zone 30 de l'une rondpoint jusqu'au l'autre au grande carrefour. 30 ne veut pas dire 35 ou 40. Meme pas 25; ne pas exaggerer."
+    "en": "A 30 zone from the bus stop at the roundabout to the bus stop (no. 22) at the big intersection. 30 is not 35 or 40. Not 25 either; don't overdo it.",
+    "fr": "Une zone 30 de l'arrêt de bus au rond-point jusqu'à l'arrêt de bus (n° 22) au grand carrefour. 30, ce n'est pas 35 ou 40. Pas 25 non plus ; n'exagérez pas."
    },
    "photos": []
   },
@@ -242,8 +242,8 @@
    "lon": 4.434882,
    "text": {
     "nl": "Einde zone 30",
-    "en": "End of the 30-zone",
-    "fr": "Fin de zone 30"
+    "en": "End of the 30 zone.",
+    "fr": "Fin de la zone 30."
    },
    "photos": []
   },
@@ -253,8 +253,8 @@
    "lon": 4.432372,
    "text": {
     "nl": "Let op de voorrangsregeling ivm de wegversmalling",
-    "en": "Mind the priority because of the narrow road",
-    "fr": "Attention a la priorite en cause de retrissement de la rue"
+    "en": "Mind the priority rules because of the road narrowing.",
+    "fr": "Attention à la priorité à cause du rétrécissement de la route."
    },
    "photos": []
   },
@@ -264,8 +264,8 @@
    "lon": 4.444227,
    "text": {
     "nl": "Neem je de afslag Kraainem-Woluwe, pas dan op; de snelheid gaat van 90...",
-    "en": "If you take the exit Kraainem-Woluwe, watch out; the speedlimit is taken down to 90...",
-    "fr": "Si tu prends la sortie Kraainem-Woluwe, faites attention; la limite devient 90..."
+    "en": "If you take the Kraainem-Woluwe exit, watch out: the speed limit drops from 90...",
+    "fr": "Si vous prenez la sortie Kraainem-Woluwe, attention : la vitesse passe de 90..."
    },
    "photos": []
   },
@@ -276,7 +276,7 @@
    "text": {
     "nl": "Naar 70...",
     "en": "To 70...",
-    "fr": "à 70..."
+    "fr": "À 70..."
    },
    "photos": []
   },
@@ -287,7 +287,7 @@
    "text": {
     "nl": "Naar 50.",
     "en": "To 50.",
-    "fr": "à 50."
+    "fr": "À 50."
    },
    "photos": []
   },
@@ -297,8 +297,8 @@
    "lon": 4.406419,
    "text": {
     "nl": "Nog een stopbord: volledig stoppen dus!",
-    "en": "Another stopsign: so make sure to stop!",
-    "fr": "Encore une panneau stop: faut donc arreter completement!"
+    "en": "Another stop sign: make sure you come to a complete stop!",
+    "fr": "Encore un stop : arrêtez-vous donc complètement !"
    },
    "photos": []
   },
@@ -308,8 +308,8 @@
    "lon": 4.399166,
    "text": {
     "nl": "Als je vanaf het examencentrum komt en rechtsaf moet slaan, mag de busbaan NIET worden gebruikt!",
-    "en": "If, coming from the examcenter, you have to turn right, you can NOT use the buslane!",
-    "fr": "si, en venant du centre d'examen, il faut tourner a la droite, il est INTERDITE d'utiliser la bande bus!"
+    "en": "If you come from the exam centre and have to turn right, you must NOT use the bus lane!",
+    "fr": "Si, en venant du centre d'examen, vous devez tourner à droite, il est INTERDIT d'utiliser la bande bus !"
    },
    "photos": []
   },
@@ -319,8 +319,8 @@
    "lon": 4.391613,
    "text": {
     "nl": "Nog zo'n lekker kruispunt.. Let op dat je de blauwe pijl RECHTS voorbij rijdt, en probeer correct voor te sorteren..",
-    "en": "Another doozy.. Pass the blue sign with the arrow on its RIGHT, and try to preselect correctly..",
-    "fr": "Encore une piege.. Pass la panneau avec la fleche a sa DROITE, et essaies de preselectionner correctement.."
+    "en": "Another tricky intersection... Pass the blue sign with the arrow on its RIGHT, and try to choose the correct lane early.",
+    "fr": "Encore un carrefour délicat... Dépassez le panneau bleu avec la flèche par la DROITE et essayez de bien vous placer à l'avance."
    },
    "photos": []
   },
@@ -331,7 +331,7 @@
    "text": {
     "nl": "Op deze hele weg, OOK IN DE TUNNEL, 50 km/h!",
     "en": "On this entire road, ALSO IN THE TUNNEL, 50 km/h!",
-    "fr": "Sur toute ce rue, AUSSI DANS LA TUNNEL, 50 km/h!"
+    "fr": "Sur toute cette route, AUSSI DANS LE TUNNEL, 50 km/h !"
    },
    "photos": []
   },
@@ -341,8 +341,8 @@
    "lon": 4.406419,
    "text": {
     "nl": "'t Zelfde geldt voor deze weg, inclusief tunnel, totaan Meiser: 50 km/u!",
-    "en": "Same thing on this road, including tunnel, up to Meiser: 50 km/h!",
-    "fr": "Le meme pour ce rue, tunnel inclus jusqu'a Meiser: 50 km/h!"
+    "en": "The same applies to this road, including the tunnel, up to Meiser: 50 km/h!",
+    "fr": "Même chose pour cette route, tunnel inclus, jusqu'à Meiser : 50 km/h !"
    },
    "photos": []
   },
@@ -352,8 +352,8 @@
    "lon": 4.41453,
    "text": {
     "nl": "Let op het stopbord! Voor rechtsaf sorteer je correct voor de de stoeprand te volgen.",
-    "en": "Mind the stopsign! To turn right, preselect by following the curb.",
-    "fr": "Attention a la panneau stop! Pour tourner a la droite, preselectionnes correctement en suivant la bordure."
+    "en": "Mind the stop sign! To turn right, choose the correct lane early and follow the kerb.",
+    "fr": "Attention au stop ! Pour tourner à droite, placez-vous correctement à l'avance en suivant le bord du trottoir."
    },
    "photos": []
   },
@@ -363,8 +363,8 @@
    "lon": 4.410281,
    "text": {
     "nl": "Alleen de bus mag rechtdoor naar het verkeerslicht: jij moet rechtsaf slaan!",
-    "en": "Only the bus can go straight ahead to towards the trafficlight: you have to turn right!",
-    "fr": "Que le bus peut aller toute droite vers la feu: il faut que tu tournes droite!"
+    "en": "Only the bus may go straight ahead to the traffic light: you have to turn right!",
+    "fr": "Seul le bus peut aller tout droit jusqu'au feu : vous devez tourner à droite !"
    },
    "photos": []
   },
@@ -374,8 +374,8 @@
    "lon": 4.408779,
    "text": {
     "nl": "Dit is een uitstekend plekje om \"keren op de weg dmv steken\" te oefenen.",
-    "en": "This is an ideal location to practice your U-turn.",
-    "fr": "Cette rue est ideal pour practiquer la demi-tour."
+    "en": "This is an excellent spot to practise your U-turn.",
+    "fr": "Un excellent endroit pour s'entraîner à faire demi-tour."
    },
    "photos": []
   },
@@ -385,8 +385,8 @@
    "lon": 4.4319964,
    "text": {
     "nl": "Een uitstekende plek om je hellingproef in alle rust te oefenen.",
-    "en": "A perfect place to pratice your hill start without any stress.",
-    "fr": "L'endroite parfait pour practiquer la demarrage sur une montagne en toute tranquilite."
+    "en": "An excellent place to practise your hill start in peace.",
+    "fr": "Un endroit idéal pour s'entraîner tranquillement au démarrage en côte."
    },
    "photos": []
   }

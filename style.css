@@ -1,5 +1,9 @@
 *{box-sizing:border-box}html,body{height:100%;margin:0;font-family:system-ui,sans-serif}
 body{display:flex;flex-direction:column}
+:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:.5rem;top:.5rem;z-index:2000;background:#fff;padding:.4rem}
+footer{padding:.3rem .8rem;font-size:.85rem;background:#f3f4f6}footer a{color:#1d4ed8}
+.far{background:#fef3c7;padding:.5rem;border-radius:6px;font-size:.9rem}.far button{margin-left:.3rem}
 header{display:flex;justify-content:space-between;align-items:center;padding:.5rem .8rem;background:#1d4ed8;color:#fff}
 h1{font-size:1.1rem;margin:0}
 #langs button{background:transparent;color:#fff;border:1px solid #fff8;padding:.3rem .6rem;margin-left:.3rem;border-radius:6px;font-weight:600}
