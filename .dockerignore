@@ -1,5 +1,7 @@
 .git
-README.md
-Dockerfile
-docker-compose.yml
 .github
+tests
+data-store
+.env
+*.md
+docker-compose.yml

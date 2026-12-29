@@ -22,3 +22,15 @@ button{font:inherit;cursor:pointer}.nav button{padding:.5rem .8rem;border:1px so
 .list button.on{background:#e0e7ff}.list b{display:inline-block;min-width:1.6rem}
 h3{font-size:.95rem;color:#444}
 @media(max-width:760px){main{grid-template-columns:1fr;grid-template-rows:45% 55%}}
+
+header{gap:.5rem;flex-wrap:wrap}h1{flex:1}
+.btn{font:inherit;padding:.35rem .7rem;border:1px solid #ccc;background:#fff;color:#111;border-radius:6px;text-decoration:none;display:inline-block}
+header .btn{border-color:#fff8;background:transparent;color:#fff}header .btn.primary{background:#fff;color:#1d4ed8}
+.btn.primary{background:#1d4ed8;color:#fff;border-color:#1d4ed8}.btn.danger{background:#b91c1c;color:#fff;border-color:#b91c1c}
+.link{background:none;border:0;color:#1d4ed8;text-decoration:underline;padding:0 .3rem}
+.pin.user{background:#7c3aed}
+.dlg{max-width:30rem;width:92vw;border:0;border-radius:10px;padding:1rem}.dlg::backdrop{background:#0008}
+.field{display:block;margin:.5rem 0}.field span{display:block;font-size:.9rem;color:#444}.field input:not([type=file]),.field textarea{width:100%;font:inherit;padding:.4rem;border:1px solid #bbb;border-radius:6px}
+.check{display:block;margin:.5rem 0;font-size:.9rem}.msg{color:#b91c1c;margin:.4rem 0}
+.mine{list-style:none;padding:0}.mine li{padding:.4rem 0;border-bottom:1px solid #eee}.st{margin-left:.4rem;font-size:.8rem;padding:.1rem .4rem;border-radius:4px;background:#eee}
+.st.approved{background:#dcfce7}.st.rejected{background:#fee2e2}

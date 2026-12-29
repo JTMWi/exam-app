@@ -1,9 +1,9 @@
 import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { STRINGS } from '../i18n.js';
+import { STRINGS } from '../public/i18n.js';
 
-const d = JSON.parse(readFileSync(new URL('../data/evere.json', import.meta.url)));
+const d = JSON.parse(readFileSync(new URL('../public/data/evere.json', import.meta.url)));
 
 test('every point has valid coordinates, unique id and non-empty NL/EN/FR text', () => {
   const ids = new Set();
@@ -14,6 +14,8 @@ test('every point has valid coordinates, unique id and non-empty NL/EN/FR text',
     assert.ok(Array.isArray(p.photos));
   }
   assert.equal(d.points.length, 35);
+  const hidden = d.points.filter(p => p.hidden).map(p => p.id);
+  assert.deepEqual(hidden, [5]); // point 5 is parked (far outside Evere), see PLAN.md
 });
 
 test('all UI languages define the same string keys', () => {

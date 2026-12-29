@@ -58,7 +58,9 @@
     "en": "Watch out: this roundabout has 2 lanes!",
     "fr": "Attention : ce rond-point a 2 bandes !"
    },
-   "photos": []
+   "photos": [],
+   "hidden": true,
+   "hidden_reason": "Far outside Evere (~20 km); revisit later"
   },
   {
    "id": 6,
